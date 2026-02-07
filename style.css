@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f2f;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: none;
+}
+
+.search button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #4a6cff;
+    color: white;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.left {
+    width: 65%;
+}
+
+.main-card {
+    background: linear-gradient(135deg, #4b5cff, #6a5cff);
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.temp {
+    font-size: 60px;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.details div {
+    background: #1a1f4a;
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1;
+    text-align: center;
+}
+
+.details span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.days {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.days div {
+    background: #1a1f4a;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+}
+
+.right {
+    width: 25%;
+    background: #1a1f4a;
+    padding: 15px;
+    border-radius: 16px;
+}
+
+.right h3 {
+    margin-bottom: 15px;
+}
+
+.hour {
+    background: #23286b;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hour i {
+    color: #9bb0ff;
+    font-size: 20px;
+}
+
+
+
+
+
+
